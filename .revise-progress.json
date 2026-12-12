@@ -23,7 +23,8 @@
     "/crane/harga-sewa-truk-crane-di-kecamatan-tanah-sareal-kota-bogor-harian/",
     "/crane/harga-sewa-truk-crane-di-mandalajati-kota-bandung-harian/",
     "/crane/tempat-sewa-truk-crane-di-dramaga-kab-bogor/",
-    "/crane/tempat-sewa-truk-crane-di-klapanunggal-kab-bogor/"
+    "/crane/tempat-sewa-truk-crane-di-klapanunggal-kab-bogor/",
+    "/crane/tempat-sewa-truk-crane-di-senen-jakarta-pusat/"
   ],
   "failed": {
     "/crane/harga-sewa-truk-crane-di-andir-kota-bandung-harian/": 2,
@@ -441,9 +442,24 @@
     "/crane/tempat-sewa-truk-crane-di-pebayuran-kab-bekasi/": 2,
     "/crane/tempat-sewa-truk-crane-di-penjaringan-jakarta-utara/": 2,
     "/crane/tempat-sewa-truk-crane-di-periuk-kota-tangerang/": 2,
-    "/crane/tempat-sewa-truk-crane-di-pinang-kota-tangerang/": 1,
-    "/crane/tempat-sewa-truk-crane-di-pondok-aren-tangerang-selatan/": 1,
-    "/crane/tempat-sewa-truk-crane-di-pondok-gede-kota-bekasi/": 1,
-    "/crane/tempat-sewa-truk-crane-di-pondok-melati-kota-bekasi/": 1
+    "/crane/tempat-sewa-truk-crane-di-pinang-kota-tangerang/": 2,
+    "/crane/tempat-sewa-truk-crane-di-pondok-aren-tangerang-selatan/": 2,
+    "/crane/tempat-sewa-truk-crane-di-pondok-gede-kota-bekasi/": 2,
+    "/crane/tempat-sewa-truk-crane-di-pondok-melati-kota-bekasi/": 2,
+    "/crane/tempat-sewa-truk-crane-di-pulo-gadung-jakarta-timur/": 1,
+    "/crane/tempat-sewa-truk-crane-di-ranca-bungur-kab-bogor/": 1,
+    "/crane/tempat-sewa-truk-crane-di-rancasari-kota-bandung/": 1,
+    "/crane/tempat-sewa-truk-crane-di-rawalumbu-kota-bekasi/": 1,
+    "/crane/tempat-sewa-truk-crane-di-regol-kota-bandung/": 1,
+    "/crane/tempat-sewa-truk-crane-di-rumpin-kab-bogor/": 1,
+    "/crane/tempat-sewa-truk-crane-di-sawah-besar-jakarta-pusat/": 1,
+    "/crane/tempat-sewa-truk-crane-di-sawangan-depok/": 1,
+    "/crane/tempat-sewa-truk-crane-di-serang-baru-kab-bekasi/": 1,
+    "/crane/tempat-sewa-truk-crane-di-serpong-tangerang-selatan/": 1,
+    "/crane/tempat-sewa-truk-crane-di-serpong-utara-tangerang-selatan/": 1,
+    "/crane/tempat-sewa-truk-crane-di-setiabudi-jakarta-selatan/": 1,
+    "/crane/tempat-sewa-truk-crane-di-setu-kab-bekasi/": 1,
+    "/crane/tempat-sewa-truk-crane-di-setu-tangerang-selatan/": 1,
+    "/crane/tempat-sewa-truk-crane-di-sukabumi/": 1
   }
 }
