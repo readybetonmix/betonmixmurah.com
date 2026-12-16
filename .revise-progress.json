@@ -24,7 +24,9 @@
     "/crane/harga-sewa-truk-crane-di-mandalajati-kota-bandung-harian/",
     "/crane/tempat-sewa-truk-crane-di-dramaga-kab-bogor/",
     "/crane/tempat-sewa-truk-crane-di-klapanunggal-kab-bogor/",
-    "/crane/tempat-sewa-truk-crane-di-senen-jakarta-pusat/"
+    "/crane/tempat-sewa-truk-crane-di-senen-jakarta-pusat/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-bandung-kidul-kota-bandung/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-batuceper-kota-tangerang/"
   ],
   "failed": {
     "/crane/harga-sewa-truk-crane-di-andir-kota-bandung-harian/": 2,
@@ -481,9 +483,20 @@
     "/crane/tempat-sewa-truk-crane-di-tanah-abang-jakarta-pusat/": 2,
     "/crane/tempat-sewa-truk-crane-di-tangerang-kota-tangerang/": 2,
     "/crane/tempat-sewa-truk-crane-di-tangerang/": 2,
-    "/crane/tempat-sewa-truk-crane-di-tanjung-priok-jakarta-utara/": 1,
-    "/crane/tempat-sewa-truk-crane-di-tanjungsari-kab-bogor/": 1,
-    "/crane/tempat-sewa-truk-crane-di-tapos-depok/": 1,
-    "/crane/tempat-sewa-truk-crane-di-tarumajaya-kab-bekasi/": 1
+    "/crane/tempat-sewa-truk-crane-di-tanjung-priok-jakarta-utara/": 2,
+    "/crane/tempat-sewa-truk-crane-di-tanjungsari-kab-bogor/": 2,
+    "/crane/tempat-sewa-truk-crane-di-tapos-depok/": 2,
+    "/crane/tempat-sewa-truk-crane-di-tarumajaya-kab-bekasi/": 2,
+    "/crane/tempat-sewa-truk-crane-di-tebet-jakarta-selatan/": 1,
+    "/crane/tempat-sewa-truk-crane-di-tenjo-kab-bogor/": 1,
+    "/crane/tempat-sewa-truk-crane-di-tenjolaya-kab-bogor/": 1,
+    "/crane/tempat-sewa-truk-crane-di-ujung-berung-kota-bandung/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-arcamanik-kota-bandung/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-babakan-ciparay-kota-bandung/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-babakan-madang-kab-bogor/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-bandung-kulon-kota-bandung/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-bandung-wetan-kota-bandung/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-bantar-gebang-kota-bekasi/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-batununggal-kota-bandung/": 1
   }
 }
