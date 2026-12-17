@@ -26,7 +26,9 @@
     "/crane/tempat-sewa-truk-crane-di-klapanunggal-kab-bogor/",
     "/crane/tempat-sewa-truk-crane-di-senen-jakarta-pusat/",
     "/pagar/jasa-pasang-pagar-panel-beton-di-bandung-kidul-kota-bandung/",
-    "/pagar/jasa-pasang-pagar-panel-beton-di-batuceper-kota-tangerang/"
+    "/pagar/jasa-pasang-pagar-panel-beton-di-batuceper-kota-tangerang/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-babakan-ciparay-kota-bandung/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-bekasi-timur-kota-bekasi/"
   ],
   "failed": {
     "/crane/harga-sewa-truk-crane-di-andir-kota-bandung-harian/": 2,
@@ -487,16 +489,20 @@
     "/crane/tempat-sewa-truk-crane-di-tanjungsari-kab-bogor/": 2,
     "/crane/tempat-sewa-truk-crane-di-tapos-depok/": 2,
     "/crane/tempat-sewa-truk-crane-di-tarumajaya-kab-bekasi/": 2,
-    "/crane/tempat-sewa-truk-crane-di-tebet-jakarta-selatan/": 1,
-    "/crane/tempat-sewa-truk-crane-di-tenjo-kab-bogor/": 1,
-    "/crane/tempat-sewa-truk-crane-di-tenjolaya-kab-bogor/": 1,
-    "/crane/tempat-sewa-truk-crane-di-ujung-berung-kota-bandung/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-arcamanik-kota-bandung/": 1,
+    "/crane/tempat-sewa-truk-crane-di-tebet-jakarta-selatan/": 2,
+    "/crane/tempat-sewa-truk-crane-di-tenjo-kab-bogor/": 2,
+    "/crane/tempat-sewa-truk-crane-di-tenjolaya-kab-bogor/": 2,
+    "/crane/tempat-sewa-truk-crane-di-ujung-berung-kota-bandung/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-arcamanik-kota-bandung/": 2,
     "/pagar/jasa-pasang-pagar-panel-beton-di-babakan-ciparay-kota-bandung/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-babakan-madang-kab-bogor/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-bandung-kulon-kota-bandung/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-bandung-wetan-kota-bandung/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-bantar-gebang-kota-bekasi/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-batununggal-kota-bandung/": 1
+    "/pagar/jasa-pasang-pagar-panel-beton-di-babakan-madang-kab-bogor/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-bandung-kulon-kota-bandung/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-bandung-wetan-kota-bandung/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-bantar-gebang-kota-bekasi/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-batununggal-kota-bandung/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-beji-depok/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-bekasi-barat-kota-bekasi/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-bekasi-selatan-kota-bekasi/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-bekasi-utara-kota-bekasi/": 1
   }
 }
