@@ -523,5 +523,12 @@
     "matchedTitle": "Jasa Sewa Truk Crane",
     "taggedAt": "2026-12-11T23:02:58.811Z",
     "algoVersion": 2
+  },
+  "harga borong pagar panel beton per meter": {
+    "reason": "similar to existing article",
+    "matchedFile": "pagar-beton-per-meter.md",
+    "matchedTitle": "Pagar Beton Per Meter: Harga, Jenis, dan Tips Memilih yang Tepat",
+    "taggedAt": "2026-12-21T14:37:26.230Z",
+    "algoVersion": 2
   }
 }
