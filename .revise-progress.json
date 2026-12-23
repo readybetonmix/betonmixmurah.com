@@ -44,7 +44,11 @@
     "/pagar/jasa-pasang-pagar-panel-beton-di-cileungsi-kab-bogor/",
     "/pagar/jasa-pasang-pagar-panel-beton-di-cilodong-depok/",
     "/pagar/jasa-pasang-pagar-panel-beton-di-cinambo-kota-bandung/",
-    "/pagar/jasa-pasang-pagar-panel-beton-di-cipayung-depok/"
+    "/pagar/jasa-pasang-pagar-panel-beton-di-cipayung-depok/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-ciseeng-kab-bogor/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-citayam/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-dramaga-kab-bogor/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-gunung-putri-kab-bogor/"
   ],
   "failed": {
     "/crane/harga-sewa-truk-crane-di-andir-kota-bandung-harian/": 2,
@@ -556,13 +560,18 @@
     "/pagar/jasa-pasang-pagar-panel-beton-di-cilodong-depok/": 1,
     "/pagar/jasa-pasang-pagar-panel-beton-di-cimanggis-depok/": 2,
     "/pagar/jasa-pasang-pagar-panel-beton-di-cinambo-kota-bandung/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-ciomas-kab-bogor/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-cipayung-jakarta-timur/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-cipondoh-kota-tangerang/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-ciputat-tangerang-selatan/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-ciputat-timur-tangerang-selatan/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-ciracas-jakarta-timur/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-ciomas-kab-bogor/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-cipayung-jakarta-timur/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-cipondoh-kota-tangerang/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-ciputat-tangerang-selatan/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-ciputat-timur-tangerang-selatan/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-ciracas-jakarta-timur/": 2,
     "/pagar/jasa-pasang-pagar-panel-beton-di-ciseeng-kab-bogor/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-citayam/": 1
+    "/pagar/jasa-pasang-pagar-panel-beton-di-citayam/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-citeureup-kab-bogor/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-depok/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-gambir-jakarta-pusat/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-gedebage-kota-bandung/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-grogol-petamburan-jakarta-barat/": 1
   }
 }
