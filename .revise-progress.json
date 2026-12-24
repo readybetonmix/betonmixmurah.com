@@ -48,7 +48,9 @@
     "/pagar/jasa-pasang-pagar-panel-beton-di-ciseeng-kab-bogor/",
     "/pagar/jasa-pasang-pagar-panel-beton-di-citayam/",
     "/pagar/jasa-pasang-pagar-panel-beton-di-dramaga-kab-bogor/",
-    "/pagar/jasa-pasang-pagar-panel-beton-di-gunung-putri-kab-bogor/"
+    "/pagar/jasa-pasang-pagar-panel-beton-di-gunung-putri-kab-bogor/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-depok/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-jagakarsa-jakarta-selatan/"
   ],
   "failed": {
     "/crane/harga-sewa-truk-crane-di-andir-kota-bandung-harian/": 2,
@@ -568,10 +570,24 @@
     "/pagar/jasa-pasang-pagar-panel-beton-di-ciracas-jakarta-timur/": 2,
     "/pagar/jasa-pasang-pagar-panel-beton-di-ciseeng-kab-bogor/": 1,
     "/pagar/jasa-pasang-pagar-panel-beton-di-citayam/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-citeureup-kab-bogor/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-citeureup-kab-bogor/": 2,
     "/pagar/jasa-pasang-pagar-panel-beton-di-depok/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-gambir-jakarta-pusat/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-gedebage-kota-bandung/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-grogol-petamburan-jakarta-barat/": 1
+    "/pagar/jasa-pasang-pagar-panel-beton-di-gambir-jakarta-pusat/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-gedebage-kota-bandung/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-grogol-petamburan-jakarta-barat/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-gunung-sindur-kab-bogor/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-jakarta-barat/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-jakarta-pusat/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-jakarta-selatan/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-jakarta-timur/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-jakarta-utara/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-jakarta/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-jasinga-kab-bogor/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-jatiasih-kota-bekasi/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-jatisampurna-kota-bekasi/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-jatiuwung-kota-tangerang/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-jayanti-kab-tangerang/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-johar-baru-jakarta-pusat/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kab-bandung/": 1
   }
 }
