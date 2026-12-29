@@ -59,7 +59,12 @@
     "/pagar/jasa-pasang-pagar-panel-beton-di-kebayoran-lama-jakarta-selatan/",
     "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-cisauk-kab-tangerang/",
     "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-kronjo-kab-tangerang/",
-    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-legok-kab-tangerang/"
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-legok-kab-tangerang/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-gunung-kaler-kab-tangerang/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-jambe-kab-tangerang/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-pasarkemis-kab-tangerang/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-rajeg-kab-tangerang/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-sukadiri-kab-tangerang/"
   ],
   "failed": {
     "/crane/harga-sewa-truk-crane-di-andir-kota-bandung-harian/": 2,
@@ -610,16 +615,23 @@
     "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-bogor-selatan-kota-bogor/": 2,
     "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-bogor-timur-kota-bogor/": 2,
     "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-cikupa-kab-tangerang/": 2,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-curug-kab-tangerang/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-curug-kab-tangerang/": 2,
     "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-gunung-kaler-kab-tangerang/": 1,
     "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-jambe-kab-tangerang/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-kelapa-dua-kab-tangerang/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-kemiri-kab-tangerang/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-kosambi-kab-tangerang/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-mekar-baru-kab-tangerang/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-pagedangan-kab-tangerang/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-pakuhaji-kab-tangerang/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-panongan-kab-tangerang/": 1,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-pasarkemis-kab-tangerang/": 1
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-kelapa-dua-kab-tangerang/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-kemiri-kab-tangerang/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-kosambi-kab-tangerang/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-mekar-baru-kab-tangerang/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-pagedangan-kab-tangerang/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-pakuhaji-kab-tangerang/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-panongan-kab-tangerang/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-pasarkemis-kab-tangerang/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-sepatan-kab-tangerang/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-sepatan-timur-kab-tangerang/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-sindang-jaya-kab-tangerang/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-solear-kab-tangerang/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-sukamulya-kab-tangerang/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-teluknaga-kab-tangerang/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-kecamatan-tigaraksa-kab-tangerang/": 1
   }
 }
