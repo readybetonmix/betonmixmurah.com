@@ -74,7 +74,12 @@
     "/pagar/jasa-pasang-pagar-panel-beton-di-kota-tangerang/",
     "/pagar/jasa-pasang-pagar-panel-beton-di-leuwisadeng-kab-bogor/",
     "/pagar/jasa-pasang-pagar-panel-beton-di-matraman-jakarta-timur/",
-    "/pagar/jasa-pasang-pagar-panel-beton-di-menteng-jakarta-pusat/"
+    "/pagar/jasa-pasang-pagar-panel-beton-di-menteng-jakarta-pusat/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-muara-gembong-kab-bekasi/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-pademangan-jakarta-utara/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-pamijahan-kab-bogor/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-pamulang-tangerang-selatan/",
+    "/pagar/jasa-pasang-pagar-panel-beton-di-pebayuran-kab-bekasi/"
   ],
   "failed": {
     "/crane/harga-sewa-truk-crane-di-andir-kota-bandung-harian/": 2,
@@ -661,6 +666,20 @@
     "/pagar/jasa-pasang-pagar-panel-beton-di-mandalajati-kota-bandung/": 2,
     "/pagar/jasa-pasang-pagar-panel-beton-di-matraman-jakarta-timur/": 1,
     "/pagar/jasa-pasang-pagar-panel-beton-di-medan-satria-kota-bekasi/": 2,
-    "/pagar/jasa-pasang-pagar-panel-beton-di-megamendung-kab-bogor/": 1
+    "/pagar/jasa-pasang-pagar-panel-beton-di-megamendung-kab-bogor/": 2,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-mustika-jaya-kota-bekasi/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-nanggung-kab-bogor/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-neglasari-kota-tangerang/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-palmerah-jakarta-barat/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-pancoran-jakarta-selatan/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-pancoran-mas-depok/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-panyileukan-kota-bandung/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-parung-kab-bogor/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-parung-panjang-kab-bogor/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-pasar-minggu-jakarta-selatan/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-pasar-rebo-jakarta-timur/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-penjaringan-jakarta-utara/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-periuk-kota-tangerang/": 1,
+    "/pagar/jasa-pasang-pagar-panel-beton-di-pesanggrahan-jakarta-selatan/": 1
   }
 }
